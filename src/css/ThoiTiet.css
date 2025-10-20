@@ -1,0 +1,55 @@
+.weather-container {
+  max-width: 400px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  padding: 8px;
+  width: 65%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.search-box button {
+  padding: 8px 12px;
+  background-color: #0078ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background-color: #005fcc;
+}
+
+.loading {
+  color: #333;
+  font-style: italic;
+}
+
+.result-box {
+  background-color: #f8faff;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #dbe9ff;
+}
+
+.result-box h2 {
+  margin-bottom: 10px;
+}
+
+.result-box p {
+  margin: 6px 0;
+}
